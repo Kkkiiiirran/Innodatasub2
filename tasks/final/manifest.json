@@ -1,0 +1,38 @@
+{
+  "family": "piping_flow",
+  "seed": 20260,
+  "requested_base_count": 30,
+  "accepted_base_groups": 30,
+  "accepted_tasks": 75,
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "include_twins": true,
+  "include_nuisance": true,
+  "variant_counts": {
+    "base": 30,
+    "twin": 30,
+    "nuisance_theme": 5,
+    "nuisance_jpeg": 5,
+    "nuisance_border": 5
+  },
+  "skill_counts": {
+    "reachable_sinks": 17,
+    "cross_contamination": 15,
+    "valve_isolation_min": 13,
+    "fault_impact_flow": 14,
+    "single_point_bottleneck": 16
+  },
+  "tier_counts": {
+    "1": 27,
+    "2": 25,
+    "3": 23
+  },
+  "rejection_funnel": {
+    "accepted_groups": 30,
+    "gen_error:RuntimeError": 1
+  },
+  "tasks_jsonl_sha256": "622606f3a44ba944d674ecab323f61938a5fb51973bfa74e47f8f67e39da206f"
+}

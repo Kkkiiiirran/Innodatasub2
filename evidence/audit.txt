@@ -1,0 +1,114 @@
+AUDIT PASSED: True
+FAILURES: []
+{
+  "dataset": {
+    "tasks_path": "tasks\\final\\tasks.jsonl",
+    "record_count": 75,
+    "hash_mismatches": 0,
+    "variant_counts": {
+      "base": 30,
+      "twin": 30,
+      "nuisance_theme": 5,
+      "nuisance_jpeg": 5,
+      "nuisance_border": 5
+    },
+    "skill_counts": {
+      "reachable_sinks": 17,
+      "cross_contamination": 15,
+      "valve_isolation_min": 13,
+      "fault_impact_flow": 14,
+      "single_point_bottleneck": 16
+    },
+    "tier_counts": {
+      "1": 27,
+      "2": 25,
+      "3": 23
+    },
+    "prior_rates": {
+      "reachable_sinks": {
+        "majority_value": "T-1, T-2",
+        "majority_rate": 0.2143,
+        "n": 14
+      },
+      "cross_contamination": {
+        "majority_value": "YES",
+        "majority_rate": 0.5,
+        "n": 12
+      },
+      "valve_isolation_min": {
+        "majority_value": "V-06, V-08",
+        "majority_rate": 0.2,
+        "n": 10
+      },
+      "fault_impact_flow": {
+        "majority_value": "0",
+        "majority_rate": 0.25,
+        "n": 12
+      },
+      "single_point_bottleneck": {
+        "majority_value": "NONE",
+        "majority_rate": 0.5,
+        "n": 12
+      }
+    }
+  },
+  "selftest": {
+    "clean_tasks": 25,
+    "clean_witness_agreed": 25,
+    "total_mutations": 150,
+    "mutations_caught": 150,
+    "detection_rate": 1.0,
+    "by_mutation_type": {
+      "flip_valve_fill": {
+        "total": 25,
+        "caught": 25
+      },
+      "erase_junction_dot": {
+        "total": 9,
+        "caught": 9
+      },
+      "flip_check_arrow": {
+        "total": 25,
+        "caught": 25
+      },
+      "cut_pipe": {
+        "total": 25,
+        "caught": 25
+      },
+      "swap_tags": {
+        "total": 25,
+        "caught": 25
+      },
+      "corrupt_flow_lpm": {
+        "total": 25,
+        "caught": 25
+      },
+      "add_fake_junction_dot": {
+        "total": 16,
+        "caught": 16
+      }
+    },
+    "missed_examples": [],
+    "documented_scope": "Detects symbol fill flips, junction dot addition/removal, check-valve reversal, pipe breaks, valve tag swaps, and flow LPM tampering directly from PNG pixels."
+  },
+  "eval_audit": {
+    "responses_count": 195,
+    "recomputed": {
+      "google:gemini-3.5-flash-lite::C0": {
+        "n": 60,
+        "correct": 14,
+        "acc": 0.2333
+      },
+      "google:gemini-3.5-flash-lite::C1": {
+        "n": 75,
+        "correct": 34,
+        "acc": 0.4533
+      },
+      "google:gemini-3.5-flash-lite::C3": {
+        "n": 60,
+        "correct": 40,
+        "acc": 0.6667
+      }
+    }
+  }
+}

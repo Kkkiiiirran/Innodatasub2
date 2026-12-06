@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piping-flow"
+version = "0.1.0"
+description = "PipingFlow: Industrial P&ID Valve, Check-Arrow & Cross-Over Process Routing Visual Task Factory"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9,<3.12",
+    "networkx>=3.3",
+    "numpy>=1.26,<3.0",
+    "pillow>=10.3",
+    "scipy>=1.13",
+    "pytest>=8.0",
+    "python-dotenv>=1.0",
+    "google-genai>=1.0",
+    "openai>=1.0",
+]
+
+[project.scripts]
+piping-flow = "factory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gen*", "factory*", "export*", "validate*", "eval*", "notebooks*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

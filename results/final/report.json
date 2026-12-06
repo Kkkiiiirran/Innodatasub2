@@ -1,0 +1,407 @@
+{
+  "prior_baseline": {
+    "overall_prior_accuracy": 0.3333,
+    "n": 60,
+    "by_skill": {
+      "cross_contamination": {
+        "n": 12,
+        "unique_answers": 2,
+        "majority_answer": "YES",
+        "prior_accuracy": 0.5
+      },
+      "fault_impact_flow": {
+        "n": 12,
+        "unique_answers": 10,
+        "majority_answer": "0",
+        "prior_accuracy": 0.25
+      },
+      "reachable_sinks": {
+        "n": 14,
+        "unique_answers": 7,
+        "majority_answer": "T-1, T-2",
+        "prior_accuracy": 0.2143
+      },
+      "single_point_bottleneck": {
+        "n": 12,
+        "unique_answers": 5,
+        "majority_answer": "NONE",
+        "prior_accuracy": 0.5
+      },
+      "valve_isolation_min": {
+        "n": 10,
+        "unique_answers": 8,
+        "majority_answer": "V-06, V-08",
+        "prior_accuracy": 0.2
+      }
+    }
+  },
+  "by_model_condition": {
+    "google:gemini-3.1-flash-lite::C0": {
+      "n": 20,
+      "correct": 0,
+      "accuracy": 0.0,
+      "error_counts": {
+        "api_error": 20
+      },
+      "clean_finish_rate": 0.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fault_impact_flow": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "reachable_sinks": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "single_point_bottleneck": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "valve_isolation_min": {
+          "n": 4,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 8,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "2": {
+          "n": 6,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "3": {
+          "n": 6,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "google:gemini-3.1-flash-lite::C1": {
+      "n": 75,
+      "correct": 0,
+      "accuracy": 0.0,
+      "error_counts": {
+        "api_error": 75
+      },
+      "clean_finish_rate": 0.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 15,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fault_impact_flow": {
+          "n": 14,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "reachable_sinks": {
+          "n": 17,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "single_point_bottleneck": {
+          "n": 16,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "valve_isolation_min": {
+          "n": 13,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 27,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "2": {
+          "n": 25,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "3": {
+          "n": 23,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "google:gemini-3.1-flash-lite::C3": {
+      "n": 60,
+      "correct": 0,
+      "accuracy": 0.0,
+      "error_counts": {
+        "api_error": 60
+      },
+      "clean_finish_rate": 0.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "fault_impact_flow": {
+          "n": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "reachable_sinks": {
+          "n": 14,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "single_point_bottleneck": {
+          "n": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "valve_isolation_min": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 22,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "2": {
+          "n": 20,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "3": {
+          "n": 18,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      }
+    },
+    "google:gemini-3.5-flash-lite::C0": {
+      "n": 60,
+      "correct": 14,
+      "accuracy": 0.2333,
+      "error_counts": {
+        "wrong": 28,
+        "correct": 14,
+        "planted_decoy": 16,
+        "off_by_one": 2
+      },
+      "clean_finish_rate": 1.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 12,
+          "correct": 5,
+          "accuracy": 0.4167
+        },
+        "fault_impact_flow": {
+          "n": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "reachable_sinks": {
+          "n": 14,
+          "correct": 3,
+          "accuracy": 0.2143
+        },
+        "single_point_bottleneck": {
+          "n": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "valve_isolation_min": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 22,
+          "correct": 7,
+          "accuracy": 0.3182
+        },
+        "2": {
+          "n": 20,
+          "correct": 2,
+          "accuracy": 0.1
+        },
+        "3": {
+          "n": 18,
+          "correct": 5,
+          "accuracy": 0.2778
+        }
+      }
+    },
+    "google:gemini-3.5-flash-lite::C1": {
+      "n": 75,
+      "correct": 34,
+      "accuracy": 0.4533,
+      "error_counts": {
+        "correct": 34,
+        "off_by_one": 8,
+        "wrong": 19,
+        "planted_decoy": 12,
+        "near_miss": 2
+      },
+      "clean_finish_rate": 1.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 15,
+          "correct": 13,
+          "accuracy": 0.8667
+        },
+        "fault_impact_flow": {
+          "n": 14,
+          "correct": 5,
+          "accuracy": 0.3571
+        },
+        "reachable_sinks": {
+          "n": 17,
+          "correct": 7,
+          "accuracy": 0.4118
+        },
+        "single_point_bottleneck": {
+          "n": 16,
+          "correct": 6,
+          "accuracy": 0.375
+        },
+        "valve_isolation_min": {
+          "n": 13,
+          "correct": 3,
+          "accuracy": 0.2308
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 27,
+          "correct": 16,
+          "accuracy": 0.5926
+        },
+        "2": {
+          "n": 25,
+          "correct": 10,
+          "accuracy": 0.4
+        },
+        "3": {
+          "n": 23,
+          "correct": 8,
+          "accuracy": 0.3478
+        }
+      }
+    },
+    "google:gemini-3.5-flash-lite::C3": {
+      "n": 60,
+      "correct": 40,
+      "accuracy": 0.6667,
+      "error_counts": {
+        "planted_decoy": 8,
+        "correct": 40,
+        "wrong": 10,
+        "off_by_one": 1,
+        "near_miss": 1
+      },
+      "clean_finish_rate": 1.0,
+      "by_skill": {
+        "cross_contamination": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        },
+        "fault_impact_flow": {
+          "n": 12,
+          "correct": 5,
+          "accuracy": 0.4167
+        },
+        "reachable_sinks": {
+          "n": 14,
+          "correct": 11,
+          "accuracy": 0.7857
+        },
+        "single_point_bottleneck": {
+          "n": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "valve_isolation_min": {
+          "n": 10,
+          "correct": 6,
+          "accuracy": 0.6
+        }
+      },
+      "by_tier": {
+        "1": {
+          "n": 22,
+          "correct": 16,
+          "accuracy": 0.7273
+        },
+        "2": {
+          "n": 20,
+          "correct": 11,
+          "accuracy": 0.55
+        },
+        "3": {
+          "n": 18,
+          "correct": 13,
+          "accuracy": 0.7222
+        }
+      }
+    }
+  },
+  "causal_by_model": {
+    "google:gemini-3.1-flash-lite": {
+      "matched_c0_c1_n": 20,
+      "c0_blind_acc": 0.0,
+      "c1_visual_matched_c0_acc": 0.0,
+      "multimodal_gain": 0.0,
+      "matched_c1_c3_n": 60,
+      "c1_visual_matched_c3_acc": 0.0,
+      "c3_oracle_text_acc": 0.0,
+      "perception_gap_c3_minus_c1": 0.0,
+      "reasoning_gap_1_minus_c3": 1.0,
+      "twin_pairs_n": 30,
+      "twin_pair_accuracy": 0.0,
+      "twin_collapse_rate": 0.0,
+      "visual_sensitivity": 0.0,
+      "nuisance_pairs_n": 15,
+      "nuisance_flip_rate": 0.0,
+      "resolution_ablation": null
+    },
+    "google:gemini-3.5-flash-lite": {
+      "matched_c0_c1_n": 60,
+      "c0_blind_acc": 0.2333,
+      "c1_visual_matched_c0_acc": 0.45,
+      "multimodal_gain": 0.2167,
+      "matched_c1_c3_n": 60,
+      "c1_visual_matched_c3_acc": 0.45,
+      "c3_oracle_text_acc": 0.6667,
+      "perception_gap_c3_minus_c1": 0.2167,
+      "reasoning_gap_1_minus_c3": 0.3333,
+      "twin_pairs_n": 30,
+      "twin_pair_accuracy": 0.2667,
+      "twin_collapse_rate": 0.2,
+      "visual_sensitivity": 0.8,
+      "nuisance_pairs_n": 15,
+      "nuisance_flip_rate": 0.6667,
+      "resolution_ablation": null
+    }
+  }
+}

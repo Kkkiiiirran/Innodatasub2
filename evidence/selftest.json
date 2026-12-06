@@ -1,0 +1,39 @@
+{
+  "clean_tasks": 25,
+  "clean_witness_agreed": 25,
+  "total_mutations": 150,
+  "mutations_caught": 150,
+  "detection_rate": 1.0,
+  "by_mutation_type": {
+    "flip_valve_fill": {
+      "total": 25,
+      "caught": 25
+    },
+    "erase_junction_dot": {
+      "total": 9,
+      "caught": 9
+    },
+    "flip_check_arrow": {
+      "total": 25,
+      "caught": 25
+    },
+    "cut_pipe": {
+      "total": 25,
+      "caught": 25
+    },
+    "swap_tags": {
+      "total": 25,
+      "caught": 25
+    },
+    "corrupt_flow_lpm": {
+      "total": 25,
+      "caught": 25
+    },
+    "add_fake_junction_dot": {
+      "total": 16,
+      "caught": 16
+    }
+  },
+  "missed_examples": [],
+  "documented_scope": "Detects symbol fill flips, junction dot addition/removal, check-valve reversal, pipe breaks, valve tag swaps, and flow LPM tampering directly from PNG pixels."
+}

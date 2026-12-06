@@ -1,0 +1,8 @@
+{
+  "family": "piping_flow",
+  "envs_count": 75,
+  "sft_count": 75,
+  "envs_sha256": "74593c63c41cf3432b3f9d5fdbed9d4b7008bf63336950e5a720d628836cd6e4",
+  "sft_sha256": "4812dc8708e9acb699000313248fe1bf000c6d5687b6d634568415ee12b81f3b",
+  "verifier_sha256": "00a17174b1e2fb67aa15b7700f387ddebec17d2af8377df03f43fb5d2592fa34"
+}
